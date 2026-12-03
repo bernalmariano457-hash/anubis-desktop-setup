@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Anubis Wallpaper Restore
+Comment=Reaplica el fondo de pantalla de Anubis al iniciar sesión
+Exec=bash -c "sleep 3 && $HOME/anubis-desktop-setup/install.sh"
+X-GNOME-Autostart-enabled=true
+NoDisplay=true
